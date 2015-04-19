@@ -24,7 +24,7 @@ label mission_1:
     call fight(player=hero, enemy=sam, tag_p=[team_mate_1, team_mate_2], tag_e=[enemy_1, enemy_2], stage=clearing, win_label='mission_2', lose_label='mission_2', draw_label='mission_2', fight_limit=5)
 ```
 
-### API
+### Code
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L12
 
