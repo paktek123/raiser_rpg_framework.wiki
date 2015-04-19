@@ -2,7 +2,7 @@ Raiser RPG Framework has a built-in battle system. This can be easily substitute
 
 ### Fight Label (show diagram)
 
-`fight(player, enemy, tag_p=[], tag_e=[], stage=clearing, win_label='mission_2', lose_label='mission_2', draw_label='mission_2', fight_limit=20)`
+`fight(player, enemy, tag_p=[], tag_e=[], stage=clearing, win_label='generic_win', lose_label='generic_lose', draw_label='generic_draw', fight_limit=20)`
 
 parameter         | description
 ------------------|------------
