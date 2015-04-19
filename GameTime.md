@@ -10,6 +10,10 @@ GameTime must be initialised as below otherwise Ren'Py will spew errors even if 
 
 Running the `populate_events` method (https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L109) injects the events into each day depending on the type of event (See Events section). 
 
+For example if we want to make sure `Shops` close during the night, we can do something like this:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L396
+
 ### Methods
 
 It is possible to advance time by calling the `advance_time` method.
