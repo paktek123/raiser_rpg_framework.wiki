@@ -26,6 +26,8 @@ Example:
 
 `$ time_tag_show('building')`
 
+Code: 
+
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L68
 
 ### Show village map
@@ -40,6 +42,8 @@ The `show_village_map(village, player)` helper function is used to display a vil
 Example:
 
 `$ show_village_map(village=middle_town, player=hero)`
+
+Code:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L81
 
@@ -57,6 +61,10 @@ Example:
 
 `$ start_world_events(background='town_map', follow_on_label='continue_label')`
 
+Code:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L98
+
 ### Populate events
 
 The `populate_events()` helper function does not take any arguments. It is recommended to define all relevant events first then run this before the game starts. What it does:
@@ -71,6 +79,8 @@ Example:
 ALL_EVENTS += [frequency_events, ranged_event, chance_event]
 $ populate_events()
 ```
+
+Code:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L109
 
@@ -94,6 +104,10 @@ Fight helpers are internal battle system helper functions. These shouldn't need 
 - `end_match_teardown(player, enemy, match_result)`, as the name says
 - `end_match(player, enemy, tag_p, tag_e, win_label, lose_label, draw_label)`, this is called at appropriate locations to check if the match has ended, then `jump` to the relevant label depending on outcome of the fight
 - `get_tag_info(player, tag_p)`, used to determine the best match for the player's tag team
+
+Code:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L133
 
 ### Get Sensei Skill
 
