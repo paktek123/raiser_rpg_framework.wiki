@@ -60,7 +60,9 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.
 
 ### Event Helpers
 
-The `is_event_active_today(event, main_time)` can be used to find out if an event is active today.
+The `is_event_active_today(event, main_time)` can be used to find out if an event is active today. This will return `True` or `False`, which can then be used in conditional statements.
+
+Example:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L644
 
