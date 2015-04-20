@@ -144,3 +144,27 @@ These helpers are mainly used for Battles (consecutive fights), dealing with the
 Code:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L653
+
+# Label Helpers
+
+Label helpers are for built-in functionality for Raiser RPG features and also how the above Helpers interact with whats being shown on screen.
+
+### Battle / Fight system internals
+
+Fight labels are how the internals work for the Raiser battle system. These normally shouldn't need to be modified unless the look of the battle system needs to be changed or another battle system is being substituted in.
+
+- `tag_partner`, this label is used to tag a partner, it checks if the partner is not un-taggable (HP > 0) then `call` the `fight` label with different parameters.
+- `fight(*args)`, https://github.com/paktek123/raiser_rpg_framework/wiki/Battles#fight-label-show-diagram
+- `initial_pos(player, enemy)`, when the `fight` starts put player at position 1 and enemy at position 12 (see Tiles section TODO)
+- `remove_projections`, remove projections from tiles
+- `generic_win`, `generic_lose`, `generic_draw`, `mission_report` are 4 labels that are created as default labels to jump to when the relevant outcome happens. These handle logic for training spars (+ team chemistry increases), exp gain for players and if a mission was successful and advancing of time. After the fight this takes the player back to `show_village_map` helper and `villagemap` screen. 
+- `standby`, this label is run when the player presses the standby button. At the moment the player just regains chakra
+- `enemymove`, the label counterpart to the enemy_move helper function. Handles logic for when the enemy is stunned, in counter state. Increments the battle_turn counter.
+
+Code:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L5
+
+### Character Creation
+
+TODO
