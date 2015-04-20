@@ -10,7 +10,7 @@ label allocate_points:
     else:
         hide screen explanation
         "Stats have been set, game is starting now."
-        jump prologue1
+        jump startgame
         
 label reset_allocation_points:
     python:
