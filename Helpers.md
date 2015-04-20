@@ -86,7 +86,7 @@ Fight helpers are internal battle system helper functions. These shouldn't need 
 - `enemy_pattern(enemy)` is used to weight certain skills over others, it is possible to give an enemy say 5 melee skills and 1 special skill but here you can tell them to use that melee skill more than the special skill. This can be passed by giving the `Player` object, `battle_ai` argument (see Player section TODO).
 - `enemy_move_back(enemy, player, spaces=0)`, not used but it is move the enemy back the set number of spaces
 - `enemy_use_item(enemy, player)`, if enemy hp below 30% or chakra below 20% use item to heal
-- `enemy_move_around(enemy, player), used to move around the enemy
+- `enemy_move_around(enemy, player)`, used to move around the enemy
 - `enemy_move(player, enemy, stage, tag_p, tag_e)`, all the logic for how the enemy AI should behave
 - `player_bleed(target)`, if targets HP is below 30% there is a 60% chance of injury to a random limb
 - `counter_move(player, enemy)`, function is run if the player is in `counter_state`
