@@ -1,4 +1,4 @@
-Raiser RPG Framework has a built-in battle system. This can be easily substituted for any other battle system. To start a battle call the `fight` label.
+Raiser RPG Framework has a built-in battle system. This can be easily substituted for any other battle system. To start a battle `call` the `fight` label.
 
 ### Fight Label (show diagram)
 
@@ -28,4 +28,33 @@ label mission_1:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L12
 
-    
+# Team Battles (Include screens)
+
+Raiser battle system also supports Team battles. Team Battles allow multiple fights to take place and the user can choose the battle field they want to place the team members. These can be used in scenarios where the user can manage who to face off against.
+
+TODO SCREENS HERE
+
+Example:
+
+```
+label battle_mission_1:
+     $ m_infiltrate_hold_battle = BattleMission(name="Infiltrate Hold",  
+                                                hours=6,  
+                                                good_team=team_example, 
+                                                battles={'1':[thug_1], '2':[thug_2], 'last':[sam]},  
+                                                follow_on='battle_mission_finished',  
+                                                all_battles=ALL_BATTLES) 
+      
+     $ m_infiltrate_hold_battle.do_mission(c_hero) 
+
+label battle_mission_finished:
+    "The story continues"
+```
+
+Code:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/battle.rpy
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L220
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L53
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L653
+Add screen here (TODO)
