@@ -167,4 +167,16 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.
 
 ### Character Creation
 
-TODO
+See character creation section (TODO)
+
+### Battle Label Helpers
+
+See Battle section (TODO)
+
+### Redirect Helpers
+
+See Redirects section (TODO)
+
+### Location Helpers
+
+See locations section (TODO)
