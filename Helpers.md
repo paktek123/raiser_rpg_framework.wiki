@@ -24,7 +24,7 @@ The `time_tag_show` helper is used to show an image based on time. If the in-gam
 
 Example:
 
-`$ time_tag_show('building')
+`$ time_tag_show('building')`
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L68
 
