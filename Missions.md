@@ -40,4 +40,4 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/missions.rpy#
 
 ### Notes on other missions
 
-Missions are kept simply at the moment, there is code in `missions.rpy` for more possibilities but these are for future use. Use them with caution.
+Missions are kept simple at the moment, there is code in `missions.rpy` for more possibilities but these are for future use. Use them with caution.
