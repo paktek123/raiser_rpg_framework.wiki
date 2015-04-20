@@ -107,5 +107,26 @@ Code:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L614
 
+### Misc Helpers
 
-TODO MISC HELPERS
+- `get_player_by_name(name)`, returns Player object of a team member by name (string) from `current_session.team`
+- `get_battle_by_id(id)`, returns Battle object of id (string) from `current_session.battles`
+- `is_event_active_today`, https://github.com/paktek123/raiser_rpg_framework/wiki/Events#event-helpers
+- `other_villages(village)`, see Villages section (TODO)
+
+Code:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L632
+
+### Battle Helpers
+
+These helpers are mainly used for Battles (consecutive fights), dealing with the drag logic. 
+
+- `player_dragged(drags, drop)`, this handles the logic when a player tilepic is dragged on the marker, it is placed into the battle field. This is mainly based on http://www.renpy.org/doc/html/drag_drop.html
+- `populate_battles(battles, follow_on)`, used to populate the next battle with `last` being the final battle
+- `get_battle_from_label(label)`, takes the label (string) and returns the Battle object
+- `battle_finished(battles)`, returns `{'outcome': 'loss', 'is_finished': False}` by default, changes depending if the enemy team has no HP left or if `battle.finished()` returns `True`
+
+Code:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L653
