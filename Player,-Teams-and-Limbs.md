@@ -32,7 +32,7 @@ Example:
 
 Usage:
 
-The `Player` object has many methods that can be used. Generally these methods can be used by doing `hero.method_name(args)`.
+The `Player` object has many methods that can be used. Generally these methods can be used by doing `hero.method_name(args)` e.g. `player.full_heal()`
 
 - `full_heal()`, fully heals HP and Chakra and heals all injuries to limbs
 - `generate_events_for_interaction()`, run this populate events if `interaction` is set AFTER defining the object
