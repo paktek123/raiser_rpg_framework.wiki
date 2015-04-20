@@ -20,4 +20,92 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L
 
 ### Time Tag Show
 
-The `time_tag_show` helper is used to show an image based on time.
+The `time_tag_show` helper is used to show an image based on time. If the in-game time is morning, afternoon, evening or night it will show the appropriate image in /backgrounds. For time based events this function is recommended.
+
+Example:
+
+`$ time_tag_show('building')
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L68
+
+### Show village map
+
+The `show_village_map(village, player)` helper function is used to display a village map and call the `villagemap` screen. It takes a village and player object as params. What it does:
+
+- Removes any locations in current_session by setting `current_session.location = None`
+- shows the `player_stats`, `stats_screen` and `time_screen`
+- does a `time_tag_show` on `village.map`, displaying the map depending on time
+- calls the `villagemap` screen
+
+Example:
+
+`$ show_village_map(village=middle_town, player=hero)`
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L81
+
+### Start world events
+
+The `start_world_events(background, follow_on_label)`, takes a string name of the image to display and the label (string) to go to once the events have ended. What this does is:
+
+- Go through all the villages in `ALL_VILLAGES` (see constants section TODO)
+- For each village object, show the `worldevents` screen
+- Run `village.random_event()` (see village section TODO)
+- Hide the `worldevents` screen
+- Once gone through all village `jump` to `follow_on_label`
+
+Example:
+
+`$ start_world_events(background='town_map', follow_on_label='continue_label')`
+
+### Populate events
+
+The `populate_events()` helper function does not take any arguments. It is recommended to define all relevant events first then run this before the game starts. What it does:
+
+- Goes though ALL_DAYS and ALL_EVENTS
+- Populates `frequency`, `ranged`, `npc` and `chance` events into the relevant days.
+- Events will now show up in the `calendar_screen`
+
+Example:
+
+```
+ALL_EVENTS += [frequency_events, ranged_event, chance_event]
+$ populate_events()
+```
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L109
+
+### Fight helpers
+
+Fight helpers are internal battle system helper functions. These shouldn't need to be invoked directly. Will just write a summary of each one without too much detail.
+
+- `highlight_position(player, enemy, stage)`, this helper is to show move projections, active tiles and manage player movement across the tiled area
+- `show_player_at_pos(player, enemy, stage, tile, initial_movement=False)`, is to show the player's tilepic in their current position, basically turn the tile they are on red and show them on top.
+- `hide_battle_screen(all=False)` is used to hide all battle screens and fight related screens
+- `find_suitable_tag_partner(tag_e)`, is used to find the best partner for the enemy to tag depending on HP, Chakra
+- `enemy_tag_move(enemy, player, tag_p, tag_e)`, is the actual tag move that the enemy does after finding a suitable partner to tag
+- `enemy_pattern(enemy)` is used to weight certain skills over others, it is possible to give an enemy say 5 melee skills and 1 special skill but here you can tell them to use that melee skill more than the special skill. This can be passed by giving the `Player` object, `battle_ai` argument (see Player section TODO).
+- `enemy_move_back(enemy, player, spaces=0)`, not used but it is move the enemy back the set number of spaces
+- `enemy_use_item(enemy, player)`, if enemy hp below 30% or chakra below 20% use item to heal
+- `enemy_move_around(enemy, player), used to move around the enemy
+- `enemy_move(player, enemy, stage, tag_p, tag_e)`, all the logic for how the enemy AI should behave
+- `player_bleed(target)`, if targets HP is below 30% there is a 60% chance of injury to a random limb
+- `counter_move(player, enemy)`, function is run if the player is in `counter_state`
+- `remove_all_skill_affects(player, enemy)`, used to make sure HP and Chakra does not fall below zero and defensive skills end in their set duration
+- `end_match_teardown(player, enemy, match_result)`, as the name says
+- `end_match(player, enemy, tag_p, tag_e, win_label, lose_label, draw_label)`, this is called at appropriate locations to check if the match has ended, then `jump` to the relevant label depending on outcome of the fight
+- `get_tag_info(player, tag_p)`, used to determine the best match for the player's tag team
+
+### Get Sensei Skill
+
+The `get_sensei_skill(sensei, student)`, takes the sensei and student player objects as params. Returns and assigns a skill that the sensei knows but not the student otherwise return `None`. It is recommended to give the sensei more skills than the user. This concept comes from the relationship between Team 7 and Kakashi in Naruto.
+
+Example:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L426
+
+Code:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L614
+
+
+TODO MISC HELPERS
