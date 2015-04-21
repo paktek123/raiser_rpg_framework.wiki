@@ -71,4 +71,36 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/player.rpy#L4
 
 ### Limbs
 
-Each player has TODO
+Each player has 6 limbs or body parts that can possibly be injured during combat. These are `head`, `torso`, `left_arm`, `right_arm`, `left_leg` and `right_leg`. These can be accessed by doing `player.head`. These are assigned when the `LevelledPlayer` class is initialised.
+
+Usage (methods)
+
+- `injure()`, increases the `injury_severity` by 1
+- `rest(days)`, takes an integer decreases `injury_severity` depending on how many days rested
+- `heal_injury(full=True)`, fully heal the limb
+
+Limbs can be rested by visiting the hospital location (built into Raiser).
+
+### Team
+
+`Team(name, sensei=None, members=[], chemistry=0)`
+
+Parameter                | Description
+-------------------------|-------------
+name                     | Name of the team
+sensei                   | Sensei of the team, expects a `Player` object
+members                  | Expects a list of `Player` objects e.g. `[naruto, sasuke, sakura]`
+chemistry                | Default value is 0, can be used for certain events
+
+Example:
+
+`$ team_example = Team(name="Example Team", members=[hero, team_member_1, team_member_2])`
+
+Usage (methods)
+
+- `add_member(member)`, expects `Player` object, adds the member to the team
+- `remove_member(member)`, expects `Player` object, removes a member from the team
+- `increase_chemistry(exp)`, expects integer
+- `decrease_chemistry(exp)`, expects integer
+
+Teams are mainly used for the training location and battle missions (https://github.com/paktek123/raiser_rpg_framework/wiki/Battles#team-battles-include-screens)
