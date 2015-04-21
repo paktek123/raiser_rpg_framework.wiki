@@ -7,8 +7,8 @@ Please visit the relevant sections below:
 - GameTime 
 - Helpers 
 - LabelHelpers 
-- Missions (TODO)
-- Player (TODO)
+- Missions
+- Player 
 - Skills (TODO)
 - Shops (TODO)
 - Stages and Tiles (TODO)
