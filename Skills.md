@@ -24,6 +24,31 @@ duration          | For defensive skills, how long does a defensive skill last
 exp               | Experience for the skill, once this reaches `unlock_exp` the skill can be used in battle
 limbs             | Associate certain limbs with the skill, e.g. `[limb_left_leg, limb_right_leg]` will mean if both of those limbs are injured the player won't be able to perform that skill
 
+Example:
+
+`$ punching_flurry = Skill(name='Punching Flurry', skill_type='melee', label="punchingflurry", range=2, damage=20)`
+
+Usage:
+
+The `Skill` object API is explained below, these methods are normally run by doing e.g. `$ punching_flurry.set_to_default()`
+
+- `set_to_default()` - used before unlocking a new skill, inactivate the skill, set skill `tech = 0`, set skill `exp = 0`
+- `unlock(player)` - Takes `Player` object, runs `set_to_default()` and assigns the skill to the player
+- `unusable_reason(player, enemy)` - returns the reason for why skill can't used during combat
+- `is_usable(player, enemy)` - Returns `True` if the below method return `True`
+- `has_quantity()` - Returns `True` if enough quantity, only applies to weapons
+- `is_chakra_requirement_met(player)` - Returns `True` if player has enough chakra to perform the skill
+- `is_within_range(player, enemy)` - Returns `True` if player in within range of the skill relative to the enemy
+- `is_unlocked()` - Returns `True` if `exp == unlock_exp`
+- `gain_exp(exp)` - Method used to gain `exp` for the particular skill, if `exp == unlock_exp` then is unlocked and can be used in combat
+- `activate()` - set the `active` flag to `True` 
+- `deactivate()` - set the `active` flag to `False`
+- `action(player, enemy)` - Does sanity checking, makes sure player has enough chakra and limbs are not injured. Handles logic for stuns and dealing damage.
+- `append_to_skill()` - used to append the `used` attribute by 1 for each turn
+- `deal_damage(player, target, dialogue=True)` - handles the logic for how damage is dealt to the enemy/target
+- `hit_successful(player, enemy)` - Return True if the skill action is successful, depends on enemy evasion and player `base_hit_rate`
+- `stun_enemy(enemy)` - turns the `enemy.stunned` flag to `True`
+
 ### Skills and the battle system
 
-TODO
+
