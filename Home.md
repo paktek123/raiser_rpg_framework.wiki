@@ -9,7 +9,7 @@ Please visit the relevant sections below:
 - LabelHelpers 
 - Missions
 - Player 
-- Skills (TODO)
+- Skills 
 - Shops (TODO)
 - Stages and Tiles (TODO)
 - Character creation 
