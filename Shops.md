@@ -1,4 +1,4 @@
-Shops are a way of displaying items and weapons on sale. A `Shop` is NOT a `Location` but a `Shop` can be bound to a `Location`.
+Shops are a way of displaying items and weapons on sale. A `Shop` is NOT a `Location` but a `Shop` can be bound to a `Location`. Binding a `Shop` to a `Location` simply refers to making use of the `Shop` object in whatever label or screen the `Location` jumps to.
 
 `Shop(name, background=None, keeper=None, items=[])`
 
@@ -42,8 +42,4 @@ Usage (Methods)
 - `consume(player)`, takes a `Player` object, heals HP or CP or both
 - `half_price()`, half the price of the item
 - `double_price()`, double the price of the item
-
-### Binding a location and a shop
-
-TODO
 
