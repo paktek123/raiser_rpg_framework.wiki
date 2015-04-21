@@ -10,7 +10,7 @@ Please visit the relevant sections below:
 - Missions
 - Player 
 - Skills 
-- Shops (TODO)
+- Shops
 - Stages and Tiles (TODO)
 - Character creation 
 - Redirects (TODO)
