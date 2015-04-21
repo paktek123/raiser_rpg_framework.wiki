@@ -101,3 +101,8 @@ There are only 5 types of defensive skills. Inside the `deal_damage(player, targ
 ### Skill Helpers
 
 - `check_active_skill(player, skillname)`, takes a `Player` and `Skill` (or `Weapon`) object, return `True` if the skill has `active` flag set to `True`
+
+### Code
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/skill.rpy#L7
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/skill.rpy#L192
