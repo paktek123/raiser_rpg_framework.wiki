@@ -1,6 +1,6 @@
 ### Stage (add images)
 
-A stage is the made up of 12 tiles during a battle. This is what the players stand on. The only thing that can be changed is the texture of each stage (via the `Tile` objects).
+A stage is the made up of 12 tiles during a battle. This is what the players stand on. The only thing that can be changed is the texture of each stage (via the `Tile` objects). Players can only move once per turn.
 
 `Stage(name, pull, range, base_texture="clearing_base_texture", active_texture="clearing_active_texture", project_texture="clearing_project_texture", trap_texture="clearing_trap_texture")`
 
@@ -37,5 +37,20 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/stage.rpy#L14
 param             | description
 ----------------- |--------------
 position          | Integer, 1 - 12 (1 is left, 12 is right) 
+pos               | `Position` object for tile
+idle              | idle texture
+hover             | hover texture
+trap              | trap texture
+project_tex       | project texture
+stage             | `Stage` object
 
+Usage (methods)
+
+This is mainly for internal use, please refer to the code if interested.
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/tile.rpy#L92
+
+### Tile Helpers
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/tile.rpy#L135
 
