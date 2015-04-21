@@ -11,7 +11,7 @@ Please visit the relevant sections below:
 - Player 
 - Skills 
 - Shops
-- Stages and Tiles (TODO)
+- Stages and Tiles
 - Character creation 
 - Redirects (TODO)
 - Locations (TODO)
