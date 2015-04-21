@@ -49,6 +49,55 @@ The `Skill` object API is explained below, these methods are normally run by doi
 - `hit_successful(player, enemy)` - Return True if the skill action is successful, depends on enemy evasion and player `base_hit_rate`
 - `stun_enemy(enemy)` - turns the `enemy.stunned` flag to `True`
 
-### Skills and the battle system
+### Weapons
 
+Weapons are a sub-class of `Skill` and has the same methods as above.
 
+`Weapon(name, price, range, chakra_cost,  damage=0, stun=False, duration=None, element=None, tech=0, quantity=1, image=None)`
+
+param             | description
+------------------|-------------
+name              | Name of the skill, this will display `battlebars` screen
+price             | integer, price of the weapon in `Shop`
+range             | Tile range of the weapon
+chakra_cost       | Chakra needed to perform the skill
+damage            | Damage dealt by the skill
+stun              | Enemy will miss 1 turn if stunned
+duration          | turns the skill lasts for
+element           | BETA feature, can be used to inflict extra damage, can be used to separate weapons, e.g. fire sword, electric sword
+tech              | Increases with each use
+quantity          | Will decrease by 1 when the skill is used
+image             | image to display when going to `Shop`
+
+Example:
+
+`$ w_kunai = Weapon(name='Kunai', price=50, range=3, chakra_cost=10, damage=30)`
+
+Usage:
+
+`Weapon` has the same methods as `Skill`. Below are the additional methods:
+
+- `half_price()`, half the price of the weapon
+- `double_price()`, double the price of the weapon
+
+### Skills and battle mechanics
+
+When a player performs a skill this is what happens in the background:
+
+- `skill.action(player, enemy)` is called
+- This checks if the hit is successful. The algorithm is `player.base_hit_rate + self.tech - (enemy.evasion * enemy.speed)`
+- If the skill is successful then the damage algorithm is `damage = (self.damage - target.defence) + self.tech`
+
+### Defensive skills
+
+There are only 5 types of defensive skills. Inside the `deal_damage(player, target)` method there is certain logic that modifies the damage done to the `target`.
+
+- If `damagereduction` is active on the `target` then damage is reduced by 10% of their HP
+- If `chakradefence` is active on the `target` then damage is reduced by 10% of their chakra
+- If `dampen` is active on the `player` then the `player` deals 50% less damage
+- If `reflect` is active on the `target` then attack is reflected directly to the `player`
+- If `ignore` is active on the `target` then `target` takes 0 damage
+
+### Skill Helpers
+
+- `check_active_skill(player, skillname)`, this 
