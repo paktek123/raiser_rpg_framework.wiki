@@ -100,4 +100,4 @@ There are only 5 types of defensive skills. Inside the `deal_damage(player, targ
 
 ### Skill Helpers
 
-- `check_active_skill(player, skillname)`, this 
+- `check_active_skill(player, skillname)`, takes a `Player` and `Skill` (or `Weapon`) object, return `True` if the skill has `active` flag set to `True`
