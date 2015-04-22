@@ -33,6 +33,10 @@ Code
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/village.rpy#L15
 
+Screens
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L548
+
 ### Location
 
 `Location(name, label, xpos=None, ypos=None, background=None, events=[], map_pic_idle=None, map_pic_hover=None, npc=[], visits=0)`
