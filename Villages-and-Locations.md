@@ -66,3 +66,5 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/village.rpy#L
 
 - `time_between_village(village1, village2)`, finds out the distance between the villages depending on xpos and ypos and sanitizes it into days. Used mainly in the `travel` location.
 
+### Village and Location screens
+
