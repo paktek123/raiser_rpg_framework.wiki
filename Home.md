@@ -15,5 +15,5 @@ Please visit the relevant sections below:
 - Character creation 
 - Constants (TODO)
 - Redirects (TODO)
-- Locations (TODO)
-- Screens (TODO)
+- Locations and Villages
+- Tests (TODO)
