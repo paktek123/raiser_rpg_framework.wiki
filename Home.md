@@ -13,7 +13,7 @@ Please visit the relevant sections below:
 - Shops
 - Stages and Tiles
 - Character creation 
-- Constants (TODO)
-- Redirects (TODO)
+- Constants 
+- Redirects 
 - Locations and Villages
 - Tests (TODO)
