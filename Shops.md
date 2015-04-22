@@ -43,3 +43,6 @@ Usage (Methods)
 - `half_price()`, half the price of the item
 - `double_price()`, double the price of the item
 
+### Screens
+
+https://github.com/paktek123/raiser_rpg_framework/wiki/Villages-and-Locations#hospital-shop
