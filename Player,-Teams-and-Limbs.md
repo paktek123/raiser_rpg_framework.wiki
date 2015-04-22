@@ -104,3 +104,8 @@ Usage (methods)
 - `decrease_chemistry(exp)`, expects integer
 
 Teams are mainly used for the training location and battle missions (https://github.com/paktek123/raiser_rpg_framework/wiki/Battles#team-battles-include-screens)
+
+### Screens
+
+Player stats: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L439
+Player stats toggle: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L482
