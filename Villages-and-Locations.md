@@ -155,3 +155,5 @@ Label Helpers: https://github.com/paktek123/raiser_rpg_framework/blob/master/cor
 Village Map
 -----------
 The `villagemap` screen shows all locations ( by default as `textbuttons`), events and NPC events. Feel free to modify this screen and make it look like an imagemap.
+
+Screen: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L387
