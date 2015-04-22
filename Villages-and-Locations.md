@@ -43,5 +43,26 @@ name                   | Name of the location
 label                  | The label to jump to when clicked on during `villagemap` screen
 xpos                   | For imagemaps or if want to display `imagebutton` in a certain xpos for screens (integer or float)
 ypos                   | For imagemaps or if want to display `imagebutton` in a certain ypos for screens (integer of float)
-background             | Expects a string
+background             | Expects a string, image name
+events                 | Expects a list of events associated with the location. These can be run in `location_redirect`
+map_pic_idle           | Idle image for `imagebutton` or imagemaps
+map_pic_hover          | Idle image for `imagebutton` or imagemaps
+npc                    | Expects list of `Player` objects
+visits                 | Can be used to log statistics or discounts on 10th visit etc
+
+Example
+
+`$ l_hospital = Location(name='Hospital', label='village_hospital', events=[e_hospital_discount])`
+
+Usage (Methods)
+
+- `interact(player, village)`, calls `label` and passes `player` and `village` as arguments to the label
+
+Code
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/village.rpy#L57
+
+### Village Helpers
+
+- `time_between_village(village1, village2)`, finds out the distance between the villages depending on xpos and ypos and sanitizes it into days. Used mainly in the `travel` location.
 
