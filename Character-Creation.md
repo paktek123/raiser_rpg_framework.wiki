@@ -21,6 +21,8 @@ label reset_allocation_points:
     jump allocate_points
 ```
 
+### Character creation screen
+
 If the above label is called or jumped to then the `allocatepoints` screen in shown. It can be customized here:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L35
