@@ -75,6 +75,7 @@ Village Arena
 The `villagearena(village, player)` screen can be used with any location, as long as the `label` is set to `village_arena`.
 
 Example: `$ l_arena = Location(name='Arena', label='village_arena')`
+
 Screen: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L73
 Label Helpers: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L480
 
@@ -83,6 +84,7 @@ Hospital Shop
 The `hospitalshop(village, player)` screen can be used with any location, as long as the `label` is set to `village_hospital`.
 
 Example: `$ l_hospital = Location(name='Hospital', label='village_hospital', events=[e_hospital_discount])`
+
 Screen: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L92
 Label Helpers: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L485
 
@@ -91,6 +93,7 @@ Weapon Shop
 The `weaponshop(village, player)` screen can be used with any location, as long as the `label` is set to `village_weaponshop`.
 
 Example: `$ l_weapon_shop = Location(name='Weapon', label='village_weaponshop', events=[e_weapon_discount])`
+
 Screen: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L136
 Label Helpers: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L557
 
@@ -99,6 +102,7 @@ Village Missions
 The `villagemissions(village, player)` screen used with any location, as long as the `label` is set to `village_missions`.
 
 Example: `$ l_town_mission = Location(name='Mission', label='village_missions', events=[],)`
+
 Screen: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L169
 Label Helpers: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L564
 
@@ -113,6 +117,7 @@ Village Training
 The `training(village, player)` screen used with any location, as long as the `label` is set to `village_training`.
 
 Example: `$ l_training_ground = Location(name='Training', label='village_training')`
+
 Screen: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L208
 Label Helpers: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L416
 
@@ -123,6 +128,7 @@ Village Level Up
 The `levelup(village, player)` screen used with any location, as long as the `label` is set to `village_levelup`.
 
 Example: `$ l_level_up = Location(name='Level Up', label='village_levelup')`
+
 Screen: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L283
 Label Helpers: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L411
 
