@@ -41,3 +41,7 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/missions.rpy#
 ### Notes on other missions
 
 Missions are kept simple at the moment, there is code in `missions.rpy` for more possibilities but these are for future use. Use them with caution.
+
+### Screens
+
+https://github.com/paktek123/raiser_rpg_framework/wiki/Villages-and-Locations#village-missions
