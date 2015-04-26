@@ -32,6 +32,10 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/stage.rpy#L14
 
 ### Tiles
 
+In the below pic the tiles are numbered by position.
+
+![tiles](https://github.com/paktek123/raiser_rpg_framework/blob/master/screenshots/screenshot1.png)
+
 `Tile(position, pos, idle, hover, trap, project_tex, stage)`
 
 param             | description
