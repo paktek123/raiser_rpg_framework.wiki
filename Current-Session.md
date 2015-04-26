@@ -11,7 +11,7 @@ label example_2:
    "[param1] [param2]"
    return
 ```
-Running this will show the value of param1 and param2 on screen, then we will proceed to jump to example_2 and we will lose the values of param1 and param2. Unfortunately Ren'Py does not support the `call` statement in screen actions but it does support `Jump`. This is why the following will work:
+Running this will show the value of param1 and param2 on screen, then we will proceed to `jump` to example_2 and we will lose the values of param1 and param2. Unfortunately Ren'Py does not support the `call` statement in screen actions but it does support `Jump`. This is why the following will work:
 
 ```
 label example_1(param1, param2):
