@@ -25,7 +25,7 @@ Example:
 
 `test_ranged_event = Event("Ranged Event", "RE", start=(15, 5), finish=(14, 7), label="ranged_event")`
 
-In the above example, "Ranged Events" will take place from 15 May to 14 July every year. This is meant to be used for tournaments or possibly missions that are only available during a certain time in the year.
+In the above example, "Ranged Event" will take place from 15 May to 14 July every year. This is meant to be used for tournaments or possibly missions that are only available during a certain time in the year.
 
 ### Chance / Probability events
 
