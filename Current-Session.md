@@ -25,7 +25,7 @@ label example_2:
    return
 ```
 
-The CurrentSession object is used to store data about fight, battles, location, village and player information. Feel free to use this object to store anything that is not too memory heavy.
+The CurrentSession object is used to store data about fight, battles, location, village and player information. Feel free to use this object to store anything that is not too memory heavy. Please see the redirects section: https://github.com/paktek123/raiser_rpg_framework/wiki/Redirects
 
 ### Code
 
