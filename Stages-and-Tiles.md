@@ -1,4 +1,4 @@
-### Stage (add images)
+### Stage 
 
 A stage is the made up of 12 tiles during a battle. This is what the players stand on. The only thing that can be changed is the texture of each stage (via the `Tile` objects). Players can only move once per turn.
 
