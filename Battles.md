@@ -1,6 +1,6 @@
 Raiser RPG Framework has a built-in battle system. This can be easily substituted for any other battle system. To start a battle `call` the `fight` label.
 
-### Fight Label (show diagram)
+### Fight Label
 
 ![fight screen](https://github.com/paktek123/raiser_rpg_framework/blob/master/screenshots/screenshot1.png)
 
@@ -34,7 +34,7 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.
 
 Raiser battle system also supports Team battles. Team Battles allow multiple fights to take place and the user can choose the battle field they want to place the team members. These can be used in scenarios where the user can manage who to face off against.
 
-TODO SCREENS HERE
+![Battle](https://github.com/paktek123/raiser_rpg_framework/blob/master/screenshots/screenshot2.png)
 
 Example:
 
