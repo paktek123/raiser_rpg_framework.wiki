@@ -1,6 +1,6 @@
 The CurrentSession object is used to persist context across a `jump`. This is best illustrated with an example:
 
-Foe example:
+For example:
 
 ```
 label example_1(param1, param2):
