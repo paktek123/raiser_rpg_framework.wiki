@@ -1,4 +1,4 @@
-Events are a way of defining time based events. There are 4 types of events that can be defined. Multiple events can take place on the same day.
+Events are a way of defining time based events. There are 4 types of events that can be defined. Multiple events can take place on the same day. Once the event is created it needs to added to the `ALL_EVENTS` aggregate.
 
 ### Frequency Events
 
@@ -6,7 +6,10 @@ These events take place on the same day every month.
 
 Example:
 
-`$ test_event = Event("Frequency Event", "FE", frequency=(1, 10))`
+```
+$ test_event = Event("Frequency Event", "FE", frequency=(1, 10))
+$ ALL_EVENTS += [test_event]
+```
 
 In the above example, an event called "Frequency event" will take place every 1st and 10th of the month. This is perfect for certain scenarios such as weapon discounts or special exp gaining events.
 
