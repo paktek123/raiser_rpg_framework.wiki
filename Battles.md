@@ -30,7 +30,7 @@ label mission_1:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L12
 
-# Team Battles (Include screens)
+# Team Battles 
 
 Raiser battle system also supports Team battles. Team Battles allow multiple fights to take place and the user can choose the battle field they want to place the team members. These can be used in scenarios where the user can manage who to face off against.
 
