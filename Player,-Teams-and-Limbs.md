@@ -16,8 +16,8 @@ lvl                      | This is the level of the player. Stats are auto gener
 name                     | Name of the `Player` object, NOT the character name
 picname                  | Name of image used during `start_world_events` helper (see Helpers)
 character                | The `Character` object for the player
-tilepic                  | The image for the player to display on the stage tiles, can be _r or _l
-hudpic                   | The image to be displayed during the battle screen
+tilepic                  | The image for the player to display on the stage tiles, can be _r or _l, https://github.com/paktek123/raiser_rpg_framework/wiki/Battles
+hudpic                   | The image to be displayed during the battle screen, https://github.com/paktek123/raiser_rpg_framework/wiki/Battles
 skill_pool               | A list of skills the player can use, these show up in the relevant sections, determined by `skill_type`
 special_tags             | Can be used to boost certain stats e.g. passing `['speed', 'strength']` will add between 6 to 10 points to that attribute. Note passing `['strength', 'strength']` will add 12 to 20 points.
 home_village             | Takes `Village` object, used to return
