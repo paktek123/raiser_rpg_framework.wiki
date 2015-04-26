@@ -39,7 +39,7 @@ In the above example, "Probability Event" has a 2% chance happening every day. T
 
 ### NPC events
 
-Each Player object (link to Player section) can be given interaction data. When the interaction is defined it generates events and will automatically try to jump to a label called 'test_player1'. The number should be incremented within the label.
+Each Player object (https://github.com/paktek123/raiser_rpg_framework/wiki/Player,-Teams-and-Limbs) can be given interaction data. When the interaction is defined it generates events and will automatically try to jump to a label called 'test_player1'. The number should be incremented within the label.
 
 Example:
 
