@@ -51,9 +51,9 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L
 
 The `start_world_events(background, follow_on_label)`, takes a string name of the image to display and the label (string) to go to once the events have ended. What this does is:
 
-- Go through all the villages in `ALL_VILLAGES` (see constants section TODO)
+- Go through all the villages in `ALL_VILLAGES` ([Aggregates](https://github.com/paktek123/raiser_rpg_framework/wiki/Aggregated-Entities))
 - For each village object, show the `worldevents` screen
-- Run `village.random_event()` (see village section TODO)
+- Run `village.random_event()` ([Villages](https://github.com/paktek123/raiser_rpg_framework/wiki/Villages-and-Locations))
 - Hide the `worldevents` screen
 - Once gone through all village `jump` to `follow_on_label`
 
@@ -69,7 +69,7 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L
 
 The `populate_events()` helper function does not take any arguments. It is recommended to define all relevant events first then run this before the game starts. What it does:
 
-- Goes though ALL_DAYS and ALL_EVENTS
+- Goes though `ALL_DAYS` and `ALL_EVENTS`
 - Populates `frequency`, `ranged`, `npc` and `chance` events into the relevant days.
 - Events will now show up in the `calendar_screen`
 
@@ -126,7 +126,7 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/helpers.rpy#L
 - `get_player_by_name(name)`, returns Player object of a team member by name (string) from `current_session.team`
 - `get_battle_by_id(id)`, returns Battle object of id (string) from `current_session.battles`
 - `is_event_active_today`, https://github.com/paktek123/raiser_rpg_framework/wiki/Events#event-helpers
-- `other_villages(village)`, see Villages section (TODO)
+- `other_villages(village)`, [Village](https://github.com/paktek123/raiser_rpg_framework/wiki/Villages-and-Locations)
 
 Code:
 
@@ -164,19 +164,3 @@ Fight labels are how the internals work for the Raiser battle system. These norm
 Code:
 
 https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L5
-
-### Character Creation
-
-See character creation section (TODO)
-
-### Battle Label Helpers
-
-See Battle section (TODO)
-
-### Redirect Helpers
-
-See Redirects section (TODO)
-
-### Location Helpers
-
-See locations section (TODO)
