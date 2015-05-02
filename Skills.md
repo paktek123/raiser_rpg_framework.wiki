@@ -15,7 +15,7 @@ param             | description
 name              | Name of the skill, this will display `battlebars` screen
 skill_type        | `'melee', 'special', 'ranged', 'defence', 'weapon'`, explained above
 label             | Name of attribute to give the `Player` object, if I call this `punch` then from the `Player` object can do `player.punch` to access this skill
-range             | Tile range (see Tile Section)
+range             | Tile range (see [Tiles](https://github.com/paktek123/raiser_rpg_framework/wiki/Stages-and-Tiles#tiles))
 tech              | This any extra damage to be added to the base damage. This increases the more the player uses the skill
 chakra_cost       | Mainly for Special skills but can be used for others
 damage            | How much damage will be dealt to the opponent, this depends on the opponent's defence
