@@ -4,7 +4,7 @@ Here is the general flow of a redirect:
 
 1. User is at screen
 2. User clicks a button (to buy an item or to use a skill or to visit a location)
-3. The `CurrentSession` object is populated with information usually related to the redirect e.g. the `skill_redirect` stores `main_player', `village` and `skill` in the `CurrentSession` object. These variables are set using `SetField` screen action in Ren'Py.
+3. The `CurrentSession` object is populated with information usually related to the redirect e.g. the `skill_redirect` stores `main_player`, `village` and `skill` in the `CurrentSession` object. These variables are set using `SetField` screen action in Ren'Py.
 4. There is a `Jump` screen action to jump to the relevant redirect label. Redirects can be found here: https://github.com/paktek123/raiser_rpg_framework/blob/master/core/labelhelpers.rpy#L269
 5. Redirect label handles the logic, if its a skill it will run `action` or `apply` depending if it is a defensive or offensive skill. If its an item then the player will buy the item, if its a mission then time will advance and mission will jump to the mission label.
 6. Once the action has been taken, the redirect can go anywhere (by using `jump` or `call`). When buying items the redirect will go to back to the shop screen, during battle it will jump onto the `enemymove` label.
