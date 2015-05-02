@@ -1,8 +1,18 @@
 Missions are used to jump to certain labels mainly to progress the story or to unlock characters etc. Each mission is given a rank and are sorted based on that rank. On the `villagemap` screen these can be accessed under the `missions` location. There are 3 types of missions.
 
-### Label Mission (Show screenshot of mission in location)
+### Mission requirements
 
-Label missions are used to `jump` to a particular label and advance time. In the below example, starting the mission will advance 6 in-game hours and then mission will start. The mission MUST be added to `ALL_MISSIONS` variable to show up in the `villagemissions` screen.
+The player must be a certain level before they can perform the mission. This is configured here:
+
+https://github.com/paktek123/raiser_rpg_framework/blob/master/core/screens.rpy#L172
+
+By default D, C rank missions can be accessed by level 1 player, D rank by level 30 players etc.
+
+### Label Mission
+
+Label missions are used to `jump` to a particular label and advance time. In the below example, starting the mission will advance 6 in-game hours and then mission will start. The mission MUST be added to `ALL_MISSIONS` variable to show up in the `villagemissions` screen. Missions will be categorised by rank under the `mission` location. 
+
+![Rank](https://github.com/paktek123/raiser_rpg_framework/blob/master/screenshots/screenshot4.png)
 
 Example:
 
@@ -40,7 +50,7 @@ https://github.com/paktek123/raiser_rpg_framework/blob/master/core/missions.rpy#
 
 ### Notes on other missions
 
-Missions are kept simple at the moment, there is code in `missions.rpy` for more possibilities but these are for future use. Use them with caution.
+Missions are kept simple at the moment, there is code in `missions.rpy` for more possibilities but these are for future use. 
 
 ### Screens
 
