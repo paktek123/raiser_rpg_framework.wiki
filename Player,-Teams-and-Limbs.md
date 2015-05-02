@@ -4,9 +4,11 @@ Players are what users can control in the battle system, village maps and locati
 
 `Player` is the base class for `LevelledPlayer`. It is recommended to use `LevelledPlayer` instead.
 
-### LevelledPlayer (show diagram)
+### LevelledPlayer
 
-Use this class to define players. It is the child class for `Player` and generates stats based on the level.
+Use this class to define players. It is the child class for `Player` and generates stats based on the level. The different attributes and images will be placed in the battle screens as below:
+
+https://github.com/paktek123/raiser_rpg_framework/wiki/Battles#fight-label
 
 `LevelledPlayer(lvl, name='Thug', picname="hero_tile_r", character=None, tilepic="hero_tile_r", hudpic='hero_hud', skill_pool=[], special_tags=[], home_village=None, tile=None, battle_ai=[], interaction={}, weapons=[])`
 
