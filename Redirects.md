@@ -1,4 +1,4 @@
-In `labelhelpers.rpy` there is section dedicated to redirects. Redirects are a way of persisting context across `renpy.jump` by using the `CurrentSession` object as a store. This also gives us the extra head room in introduce intermediate logic such as advance time or check for certain events.
+In `labelhelpers.rpy` there is section dedicated to redirects. Redirects are a way of persisting context across `renpy.jump` by using the `CurrentSession` object as a store. This also gives us the extra head room to introduce intermediate logic such as advance time or check for certain events.
 
 Here is the general flow of a redirect:
 
