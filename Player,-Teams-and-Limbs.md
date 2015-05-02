@@ -55,7 +55,7 @@ The `Player` object has many methods that can be used. Generally these methods c
 - `set_sensei()`, if player is member of team, sets the sensei for the player
 - `is_injured()`, if any limb is injured return `True`
 - `injury_chance(chance=0.00)`, pass the chance param for the player to have a chance of injuring a random limb
-- `increase_hp(health). use to heal HP
+- `increase_hp(health)`, use to heal HP
 - `increase_chakra(chakra)`, use to heal chakra
 - `increase_bond(bond)`, increase bond with other characters, max limit is 100
 - `gain_exp(exp)`, use to give the player experience, `level_up` is called within
