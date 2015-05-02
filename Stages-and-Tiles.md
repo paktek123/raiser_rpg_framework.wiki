@@ -18,7 +18,7 @@ Note: texture are defined by default
 
 Example:
 
-`$ clearing = Stage(name='Clearing', pull=1, range=1)
+`$ clearing = Stage(name='Clearing', pull=1, range=1)`
 
 Usage (methods)
 
