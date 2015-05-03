@@ -1,19 +1,6 @@
-Welcome to the raiser_rpg_framework wiki!
+Welcome to the Raiser RPG Framework wiki!
 
-Please visit the relevant sections below:
-- Battles 
-- Current Session 
-- Events 
-- GameTime 
-- Helpers 
-- LabelHelpers 
-- Missions
-- Player 
-- Skills 
-- Shops
-- Stages and Tiles
-- Character creation 
-- Constants 
-- Redirects 
-- Locations and Villages
-- Tests (TODO)
+Raiser RPG Framework is a way to create RPGs with the Ren'Py gaming engine. To learn more please follow the links to the relevant section!
+
+Quick Start Tutorial: https://github.com/paktek123/raiser_rpg_framework#quick-start
+
